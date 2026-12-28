@@ -1,5 +1,5 @@
 # ☠️ RK CYBER LAB
-### 🟢 CYBER MIND SPACE
+### 🟢 RK CYBER LAB
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Welcome+to+RK+CYBER+LAB;Cybersecurity+%7C+Ethical+Hacking;Hack+%E2%80%A2+Learn+%E2%80%A2+Secure+%E2%80%A2+Grow" />
@@ -13,7 +13,7 @@
 
 ## 👨‍💻 ABOUT THE CYBER MIND
 
-Hello! I'm **Rajkumar Verma**, the creator of RK CYBER LAB.
+Hello! I'm **RAJ RK CYBER LAB**, the creator of RK CYBER LAB.
 
 I'm passionate about cybersecurity, ethical hacking, networking, Linux, and security research.
 
@@ -108,14 +108,61 @@ My goal is to learn, build, explore, and share cybersecurity knowledge while pro
 ---
 
 ## 🌐 CONNECT WITH ME
+<!-- CONTACT SECTION -->
+
+<h2 align="center">📞 CONTACT ME</h2>
 
 <p align="center">
-  <a href="https://github.com/rajrkcyberlab">
-    <img src="https://img.shields.io/badge/GitHub-RK_Cyber_Lab-181717?style=for-the-badge&logo=github" />
+  <b>RK CYBER LAB</b>
+</p>
+
+<p align="center">
+  Cybersecurity | Ethical Hacking | Penetration Testing
+</p>
+
+<p align="center">
+  For Cybersecurity Projects, Collaboration, Professional
+  Queries and Business Enquiries, Feel Free to Contact Me.
+</p>
+
+<p align="center">
+   <b>Email:</b>raj.rkcyberlab@gmail.com
+  <a href="mailto:YOUR_EMAIL@gmail.com"></a>
+</p>
+
+<h3 align="center">🌐 CONNECT WITH ME</h3>
+
+<p align="center">
+  <a href="YOUR_INSTAGRAM_LINK">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+
+  <a href="YOUR_FACEBOOK_LINK">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  </a>
+
+  <a href="YOUR_YOUTUBE_LINK">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+
+  <a href="YOUR_TELEGRAM_LINK">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+  </a>
+
+  <a href="YOUR_LINKEDIN_LINK">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/RK-CYBER-SECURITY">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
+
+<p align="center">
+  <b>⚡ RK CYBER LAB | LEARN • BUILD • SECURE ⚡</b>
+</p>
 
 ## ⚠️ DISCLAIMER
 
@@ -130,5 +177,5 @@ I do not support unauthorized access, illegal hacking, or malicious activities.
 <p align="center">
   <b>🟢 WELCOME TO RK CYBER LAB</b>
   <br/>
-  <b>CYBER MIND SPACE | HACK • LEARN • SECURE • GROW</b>
+  <b>RK CYBER LAB | HACK • LEARN • SECURE • GROW</b>
 </p>
