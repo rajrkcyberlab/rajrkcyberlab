@@ -1,6 +1,18 @@
 # ☠️ RK CYBER LAB
 ### 🟢 RK CYBER LAB
 
+<h1 align="center">☠️ RK CYBER LAB</h1>
+
+<p align="center">
+<img src="./hacker.png" width="300">
+</p>
+
+<h3 align="center">👨‍💻 RAJ RK CYBER LAB</h3>
+
+<p align="center">
+ETHICAL HACKER | CYBER SECURITY
+</p>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Welcome+to+RK+CYBER+LAB;Cybersecurity+%7C+Ethical+Hacking;Hack+%E2%80%A2+Learn+%E2%80%A2+Secure+%E2%80%A2+Grow" />
 </p>
