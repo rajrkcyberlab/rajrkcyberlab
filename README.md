@@ -1,5 +1,6 @@
 
-# ☠️ RK CYBER SECURITY LAB
+# ☠️ RK CYBER SECURITY LAB    
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-28 at 6 29 31 PM" src="https://github.com/user-attachments/assets/d2a1420c-4549-4f34-a99f-ab79c4add4e4" />
 
 <h1 align="center">☠️ RK CYBER SECURITY ☠️</h1>
 
@@ -13,7 +14,7 @@
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👨‍💻 ABOUT ME      
 
 - ☠️ Cybersecurity Enthusiast
 - 🔐 Ethical Hacking Learner
