@@ -8,7 +8,7 @@
 <img src="./hacker.jpeg" width="300">
 </p>
 
-<h3 align="center">👨‍💻 RAJ RK CYBER LAB</h3>
+<h1 align="center">👨‍💻 RAJ RK CYBER LAB</h1>
 
 <p align="center">
 ETHICAL HACKER | CYBER SECURITY
