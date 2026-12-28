@@ -1,10 +1,11 @@
 # ☠️ RK CYBER LAB
 ### 🟢 RK CYBER LAB
-
-<h1 align="center">☠️ RK CYBER LAB</h1>
+<p align="center">
+  <img src="./banner.jpeg" width="100%" alt="RK Cyber Lab Banner" />
+</p><h1 align="center">☠️ RK CYBER LAB</h1>
 
 <p align="center">
-<img src="./hacker.png" width="300">
+<img src="./hacker.jpeg" width="300">
 </p>
 
 <h3 align="center">👨‍💻 RAJ RK CYBER LAB</h3>
