@@ -1,9 +1,7 @@
 <img width="1600" height="900" alt="RK-CYBER-SECURITY" src="https://github.com/user-attachments/assets/5fbf945b-bdaf-4dd6-962b-f38903609c3e" />
 # ☠️ RK CYBER LAB
-### 🟢 RK CYBER LAB
-<p align="center">
-  <img src="./banner.jpeg" width="100%" alt="RK Cyber Lab Banner" />
-</p><h1 align="center">☠️ RK CYBER LAB</h1>
+
+>
 
 <p align="center">
 <img src="./hacker.jpeg" width="300">
